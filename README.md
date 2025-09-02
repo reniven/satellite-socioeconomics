@@ -74,7 +74,3 @@ DOI: [10.1126/science.aaf7894](https://doi.org/10.1126/science.aaf7894)
 - Experiment with multimodal feature fusion strategies.
 - Extend evaluation to more regions and datasets.
 - Investigate non-linear models beyond ridge regression for improved performance.
-
----
-
-## Project Structure
